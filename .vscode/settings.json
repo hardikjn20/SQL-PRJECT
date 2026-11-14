@@ -7,5 +7,10 @@
     "workbench.preferredDarkColorTheme": "Andromeda Colorizer",
     "[sql]": {
         "editor.defaultFormatter": "cweijan.vscode-mysql-client2"
-    }
+    },
+    "workbench.editor.enablePreviewFromCodeNavigation": false,
+    "workbench.editor.scrollToSwitchTabs": true,
+    "workbench.editor.showTabIndex": true,
+    "terminal.integrated.tabs.enableAnimation": false,
+    "editor.tabCompletion": "on"
 }
