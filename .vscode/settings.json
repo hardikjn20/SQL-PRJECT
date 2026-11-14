@@ -4,5 +4,8 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.wordWrap": "on",
     "workbench.colorTheme": "Andromeda Colorizer",
-    "workbench.preferredDarkColorTheme": "Andromeda Colorizer"
+    "workbench.preferredDarkColorTheme": "Andromeda Colorizer",
+    "[sql]": {
+        "editor.defaultFormatter": "cweijan.vscode-mysql-client2"
+    }
 }
