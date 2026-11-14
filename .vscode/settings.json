@@ -1,0 +1,8 @@
+{
+    "editor.fontSize": 18,
+    "files.autoSave": "afterDelay",
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.wordWrap": "on",
+    "workbench.colorTheme": "Andromeda Colorizer",
+    "workbench.preferredDarkColorTheme": "Andromeda Colorizer"
+}
