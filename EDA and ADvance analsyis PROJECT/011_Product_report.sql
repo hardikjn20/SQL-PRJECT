@@ -77,7 +77,12 @@ SELECT
         total_customers,
         Avg_selling_price,
     CASE 
-        WHEN total_order = 0  THEN  0 
+        WHEN total_order = 0 THEN 0  
+        ELSE  
+            total_sales / total_order
+    END as Avg_order_revenue,
+    CASE 
+        WHEN lifespan = 0  THEN  total_sales
         ELSE  
             round((total_sales / lifespan),1)
     END as Avg_monthly_revenue
